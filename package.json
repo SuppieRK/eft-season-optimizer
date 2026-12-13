@@ -44,7 +44,7 @@
     "vitest": "^5.1.2"
   },
   "dependencies": {
-    "flag-icons": "^7.6.0",
+    "flag-icons": "^7.8.0",
     "hyphen": "^1.14.1",
     "lucide": "^1.86.0",
     "slim-select": "^4.7.0"
